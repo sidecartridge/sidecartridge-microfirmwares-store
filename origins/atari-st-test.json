@@ -42,7 +42,7 @@
       },
       "official": false,
       "enabled": true,
-      "url": "https://github.com/volkerm25/sidecart_c64_emu/releases/latest/download/apps.json"
+      "url": "https://raw.githubusercontent.com/volkerm25/sidecartridge-apps/main/apps.json"
     }
   ]
 }
