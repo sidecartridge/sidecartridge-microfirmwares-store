@@ -230,9 +230,37 @@
       "creator": "galvanoid"
     },
     {
+      "uuid": "13a10429-2939-457a-a284-c996cfc519c5",
+      "name": "Atari 800XL Emulator",
+      "description": "Atari 800XL emulator: the RP2040 runs the Atari 8-bit computer, the Atari ST shows the picture, plays the sound on its YM2149 and supplies keyboard and joystick. OS and BASIC ROMs from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_800xl_emu#what-you-need'>Learn more</a>",
+      "image": "https://raw.githubusercontent.com/volkerm25/sidecart_800xl_emu/main/icon.png",
+      "tags": [
+        "Emulator",
+        "Atari 8-bit"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE"
+      ],
+      "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v0.1.1/13a10429-2939-457a-a284-c996cfc519c5-v0.1.1.uf2",
+      "md5": "f86526af6c5d11b1b377a324c1789ec5",
+      "version": "v0.1.1",
+      "previous_versions": [
+        {
+          "version": "v0.1.0",
+          "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v0.1.0/13a10429-2939-457a-a284-c996cfc519c5-v0.1.0.uf2",
+          "md5": "b9db7ef37ad09db005711d1119e78824"
+        }
+      ],
+      "official": false,
+      "creator": "starious"
+    },
+    {
       "uuid": "a801bcb1-6755-44f4-8d6d-922b7699976f",
       "name": "C64 Emulator",
-      "description": "Commodore 64 emulator: the RP2040 runs the C64, the Atari ST shows the picture, plays the sound on its YM2149 and supplies keyboard and joysticks. D64/D81 disks and CRT cartridges from the SD card.",
+      "description": "Commodore 64 emulator: the RP2040 runs the C64, the Atari ST shows the picture, plays the sound on its YM2149 and supplies keyboard and joysticks. D64/D81 disks and CRT cartridges from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_c64_emu#what-you-need'>Learn more</a>",
       "image": "https://raw.githubusercontent.com/volkerm25/sidecart_c64_emu/main/icon.png",
       "tags": [
         "Emulator",
@@ -244,10 +272,16 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v0.4.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v0.4.0.uf2",
-      "md5": "dd3160841f2c6b23a174f53bb09b78de",
-      "version": "v0.4.0",
-      "previous_versions": [],
+      "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v0.5.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v0.5.0.uf2",
+      "md5": "b89f3a235e2b845e8b5440a1d5db33ed",
+      "version": "v0.5.0",
+      "previous_versions": [
+        {
+          "version": "v0.4.0",
+          "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v0.4.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v0.4.0.uf2",
+          "md5": "dd3160841f2c6b23a174f53bb09b78de"
+        }
+      ],
       "official": false,
       "creator": "starious"
     }
