@@ -27,11 +27,11 @@
       "description": "All in one Hard disk, Floppy disk and Real Time emulator for Atari ST/STE/MegaST/MegaSTE/Falcon.  <a target='_blank' href='https://docs.sidecartridge.com/sidecartridge-multidevice/microfirmwares/drives_emulator/'>Learn more</a>",
       "image": "https://raw.githubusercontent.com/sidecartridge/md-drives-emulator/main/icon.png",
       "tags": [
-        "Emulation",
         "HD",
         "GEMDRIVE",
         "Floppy",
-        "RTC"
+        "RTC",
+        "Emulation"
       ],
       "devices": [
         "ST",
@@ -40,10 +40,15 @@
         "MegaSTE",
         "Falcon"
       ],
-      "binary": "https://atarist.sidecartridge.com/1805c20c-5b83-4ea1-9264-6fe13da448a0-v1.2.0.uf2",
-      "md5": "e6299064c5f47e080e113659200701d1",
-      "version": "v1.2.0",
+      "binary": "https://atarist.sidecartridge.com/1805c20c-5b83-4ea1-9264-6fe13da448a0-v1.2.1.uf2",
+      "md5": "292064de41bbeca0ee1cafe7ffc48b66",
+      "version": "v1.2.1",
       "previous_versions": [
+        {
+          "version": "v1.2.0",
+          "binary": "https://atarist.sidecartridge.com/1805c20c-5b83-4ea1-9264-6fe13da448a0-v1.2.0.uf2",
+          "md5": "e6299064c5f47e080e113659200701d1"
+        },
         {
           "version": "v1.1.0",
           "binary": "https://atarist.sidecartridge.com/1805c20c-5b83-4ea1-9264-6fe13da448a0-v1.1.0.uf2",
