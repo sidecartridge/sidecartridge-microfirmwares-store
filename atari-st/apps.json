@@ -40,10 +40,15 @@
         "MegaSTE",
         "Falcon"
       ],
-      "binary": "https://atarist.sidecartridge.com/1805c20c-5b83-4ea1-9264-6fe13da448a0-v1.2.1.uf2",
-      "md5": "292064de41bbeca0ee1cafe7ffc48b66",
-      "version": "v1.2.1",
+      "binary": "https://atarist.sidecartridge.com/1805c20c-5b83-4ea1-9264-6fe13da448a0-v1.2.2.uf2",
+      "md5": "586bb8479cbe38a199c60ddfae2b8ccd",
+      "version": "v1.2.2",
       "previous_versions": [
+        {
+          "version": "v1.2.1",
+          "binary": "https://atarist.sidecartridge.com/1805c20c-5b83-4ea1-9264-6fe13da448a0-v1.2.1.uf2",
+          "md5": "292064de41bbeca0ee1cafe7ffc48b66"
+        },
         {
           "version": "v1.2.0",
           "binary": "https://atarist.sidecartridge.com/1805c20c-5b83-4ea1-9264-6fe13da448a0-v1.2.0.uf2",
