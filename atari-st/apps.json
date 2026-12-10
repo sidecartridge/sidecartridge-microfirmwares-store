@@ -159,10 +159,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://atarist.sidecartridge.com/5a7827c7-6b1a-4d4a-bc96-99d08e81aaac-v1.1.0.uf2",
-      "md5": "b7a1758462452f88d05ecd592c50eeda",
-      "version": "v1.1.0",
+      "binary": "https://atarist.sidecartridge.com/5a7827c7-6b1a-4d4a-bc96-99d08e81aaac-v1.2.0.uf2",
+      "md5": "7702c867a0d91355753d111611a83fd4",
+      "version": "v1.2.0",
       "previous_versions": [
+        {
+          "version": "v1.1.0",
+          "binary": "https://atarist.sidecartridge.com/5a7827c7-6b1a-4d4a-bc96-99d08e81aaac-v1.1.0.uf2",
+          "md5": "b7a1758462452f88d05ecd592c50eeda"
+        },
         {
           "version": "v1.0.1beta",
           "binary": "https://atarist.sidecartridge.com/5a7827c7-6b1a-4d4a-bc96-99d08e81aaac-v1.0.1beta.uf2",
@@ -730,6 +735,32 @@
       "binary": "https://downloads.neilrackett.com/md-speccy/82172749-35b4-4878-b8f6-929d68f1a624.uf2",
       "md5": "bc9ecbe3829708f2af674a0b11088538",
       "version": "v2.0.3",
+      "previous_versions": [],
+      "official": false,
+      "creator": "neilrackett"
+    },
+    {
+      "uuid": "176c379f-ecf4-4fd8-a973-44850d76b3dd",
+      "name": "Quake Accelerator",
+      "description": "The Quake Accelerator turns your SidecarTridge Multi-device into a graphics card for TTQuake, with its RP2040 drawing the 3D view while your Atari TT or Falcon runs the rest of the game, so you can even play it on a TT with just 4MB of TT-RAM. Find out more at <a href=\"https://neilrackett.com/atarist/ataritt-ttquake-accelerator\">neilrackett.com</a>.",
+      "image": "https://downloads.neilrackett.com/ataritt-ttquake.webp",
+      "tags": [
+        "Game",
+        "FPS",
+        "3D",
+        "GPU",
+        "Accelerator",
+        "Gamepad",
+        "Mouse",
+        "Joystick"
+      ],
+      "devices": [
+        "TT",
+        "Falcon"
+      ],
+      "binary": "https://downloads.neilrackett.com/ataritt-ttquake/176c379f-ecf4-4fd8-a973-44850d76b3dd.uf2",
+      "md5": "3f2a135508c24ef004c24457b9da5d4d",
+      "version": "v0.9.0-beta.5",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
