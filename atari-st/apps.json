@@ -668,9 +668,9 @@
     },
     {
       "uuid": "7795c766-c5a8-4607-bc7d-01c55e03d300",
-      "name": "MD/Sidepad",
-      "description": "MD/Sidepad enables your SidecarTridge Multi-device to connect almost any Bluetooth gamepad to your Atari ST, TT or Falcon and use it as a joystick and/or mouse, and as a controller for any game that supports Xpad, including almost all of my Atari ST games! Find out more at <a href=\"https://neilrackett.com/atarist/md-sidepad\">neilrackett.com</a>.",
-      "image": "https://downloads.neilrackett.com/md-sidepad.webp",
+      "name": "MD/SideBlaster (formerly MD/Sidepad)",
+      "description": "An OPL3 in your SidecarT! Use your SidecarTridge Multi-device to upgrade to OPL3 music and connect up to 4 Bluetooth gamepads to your Atari ST, use one as a joystick and/or mouse, and all 4 with any game that supports Xpad, with every button, both analogue sticks, the triggers and rumble. Find out more at <a href=\"https://neilrackett.com/atarist/md-sideblaster\">neilrackett.com</a>.",
+      "image": "https://downloads.neilrackett.com/md-sideblaster.webp",
       "tags": [
         "Bluetooth",
         "Controller",
@@ -685,8 +685,8 @@
         "TT",
         "Falcon"
       ],
-      "binary": "https://downloads.neilrackett.com/md-sidepad/7795c766-c5a8-4607-bc7d-01c55e03d300.uf2",
-      "md5": "120d8a7135a4e0972018e1d31df1db01",
+      "binary": "https://downloads.neilrackett.com/md-sideblaster/7795c766-c5a8-4607-bc7d-01c55e03d300.uf2",
+      "md5": "1d3234de147f96b38271ecca67dfd32a",
       "version": "v2.0.0",
       "previous_versions": [],
       "official": false,
