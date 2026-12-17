@@ -675,7 +675,8 @@
         "Bluetooth",
         "Controller",
         "Gamepad",
-        "Joystick"
+        "Joystick",
+        "Emulation"
       ],
       "devices": [
         "ST",
@@ -686,8 +687,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-sideblaster/7795c766-c5a8-4607-bc7d-01c55e03d300.uf2",
-      "md5": "1d3234de147f96b38271ecca67dfd32a",
-      "version": "v2.0.0",
+      "md5": "7626bdf6453628e4590f2639c8b65a74",
+      "version": "v2.1.1",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
