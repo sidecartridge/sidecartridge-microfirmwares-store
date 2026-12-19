@@ -616,6 +616,34 @@
       "creator": "neilrackett"
     },
     {
+      "uuid": "318acd27-af10-45c2-8098-a5a2be378055",
+      "name": "MD/MegaDrive: Sega Mega Drive (Genesis) Emulator",
+      "description": "Turn your Atari ST into a Sega Mega Drive (Genesis) with MD/MegaDrive, powered by your SidecarTridge Multi-device! Copy your own cartridge images (.bin, .md, .gen or .smd) to the /megadrive folder on your SD card, then play them with the ST keyboard or joystick. Find out more at <a href=\"https://neilrackett.com/atarist/md-megadrive\">neilrackett.com</a>.",
+      "image": "https://downloads.neilrackett.com/md-megadrive.webp",
+      "tags": [
+        "Emulation",
+        "Mega Drive",
+        "Genesis",
+        "Game",
+        "Joystick",
+        "Gamepad"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE",
+        "TT",
+        "Falcon"
+      ],
+      "binary": "https://downloads.neilrackett.com/md-megadrive/318acd27-af10-45c2-8098-a5a2be378055.uf2",
+      "md5": "480fc0e44c233233c245175823db2831",
+      "version": "v0.9.0-beta.3",
+      "previous_versions": [],
+      "official": false,
+      "creator": "neilrackett"
+    },
+    {
       "uuid": "5453cff2-e763-4bbb-b6df-d533493bcb85",
       "name": "MD/MJPEG",
       "description": "Why watch videos at 4K resolution in 16.7 million colours when you can watch them at 0.3K in 16! Stream MJPEG video with sound from your SidecarT's SD card to your Atari ST. Find out more at <a href=\"https://neilrackett.com/atarist/md-mjpeg\">neilrackett.com</a>.",
