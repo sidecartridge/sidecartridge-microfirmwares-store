@@ -33,6 +33,16 @@
       "official": false,
       "enabled": true,
       "url": "https://raw.githubusercontent.com/galvanoid/zynaps-wide/main/apps.json"
+    },
+    {
+      "creator": {
+        "id": "starious",
+        "name": "STarious",
+        "url": "https://github.com/volkerm25"
+      },
+      "official": false,
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/volkerm25/sidecartridge-apps/main/apps.json"
     }
   ],
   "_example_unofficial_origin": {
