@@ -254,6 +254,34 @@
       "creator": "galvanoid"
     },
     {
+      "uuid": "fb38ddf9-d35d-423e-9384-b6d7be6daf43",
+      "name": "Amstrad CPC Emulator",
+      "description": "Amstrad CPC 664 emulator: the RP2040 runs the CPC, the Atari ST shows the picture, plays the sound on its YM2149 and supplies keyboard and joystick. DSK disc images and the CPC ROMs from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_cpc_emu#what-you-need'>Learn more</a>",
+      "image": "https://raw.githubusercontent.com/volkerm25/sidecart_cpc_emu/main/icon.png",
+      "tags": [
+        "Emulator",
+        "Amstrad CPC"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE"
+      ],
+      "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.3.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.3.0.uf2",
+      "md5": "8e54bbd501d250a50ddb25842c1e4ebc",
+      "version": "v0.3.0",
+      "previous_versions": [
+        {
+          "version": "v0.1.0",
+          "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.1.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.1.0.uf2",
+          "md5": "a7deaa2b27300473b97d02219b246746"
+        }
+      ],
+      "official": false,
+      "creator": "starious"
+    },
+    {
       "uuid": "13a10429-2939-457a-a284-c996cfc519c5",
       "name": "Atari 800XL Emulator",
       "description": "Atari 800XL emulator: the RP2040 runs the Atari 8-bit computer, the Atari ST shows the picture, plays the sound on its YM2149 and supplies keyboard and joystick. OS and BASIC ROMs from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_800xl_emu#what-you-need'>Learn more</a>",
