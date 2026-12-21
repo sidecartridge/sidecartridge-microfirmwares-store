@@ -180,6 +180,30 @@
       "creator": "sidecartridge"
     },
     {
+      "uuid": "39f63068-f2b2-4b99-aaf5-5210ae3ff96b",
+      "name": "Hello, SidecarT!",
+      "description": "Every new coding adventure begins with 'Hello, World!' — a minimal example microfirmware for the SidecarTridge Multi-device, and the perfect starting point for writing your own SidecarT apps for the Atari ST. Find out more at <a href=\"https://neilrackett.com/atarist/md-helloworld\">neilrackett.com</a>.",
+      "image": "https://downloads.neilrackett.com/md-helloworld.webp",
+      "tags": [
+        "Hello World",
+        "Development"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE",
+        "TT",
+        "Falcon"
+      ],
+      "binary": "https://downloads.neilrackett.com/md-helloworld/39f63068-f2b2-4b99-aaf5-5210ae3ff96b.uf2",
+      "md5": "74c781f8e0ed5077e6ed6abe7efd98f1",
+      "version": "v0.0.9",
+      "previous_versions": [],
+      "official": false,
+      "creator": "neilrackett"
+    },
+    {
       "uuid": "991d4c35-3d0d-4e90-8bff-f7f1f1f93483",
       "name": "MD/Pico3D: Open World 3D Game",
       "description": "An open-world 3D game engine for the Atari ST, powered by the SidecarTridge Multi-device. Walk around a small city, watch the colours change between day and night, and take on a few zombies along the way. Find out more at <a href=\"https://neilrackett.com/atarist/md-pico3d\">neilrackett.com</a>.",

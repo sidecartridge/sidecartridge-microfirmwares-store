@@ -513,30 +513,6 @@
       "creator": "sidecartridge"
     },
     {
-      "uuid": "39f63068-f2b2-4b99-aaf5-5210ae3ff96b",
-      "name": "Hello, SidecarT!",
-      "description": "Every new coding adventure begins with 'Hello, World!' — a minimal example microfirmware for the SidecarTridge Multi-device, and the perfect starting point for writing your own SidecarT apps for the Atari ST. Find out more at <a href=\"https://neilrackett.com/atarist/md-helloworld\">neilrackett.com</a>.",
-      "image": "https://downloads.neilrackett.com/md-helloworld.webp",
-      "tags": [
-        "Hello World",
-        "Development"
-      ],
-      "devices": [
-        "ST",
-        "STE",
-        "MegaST",
-        "MegaSTE",
-        "TT",
-        "Falcon"
-      ],
-      "binary": "https://downloads.neilrackett.com/md-helloworld/39f63068-f2b2-4b99-aaf5-5210ae3ff96b.uf2",
-      "md5": "74c781f8e0ed5077e6ed6abe7efd98f1",
-      "version": "v0.0.9",
-      "previous_versions": [],
-      "official": false,
-      "creator": "neilrackett"
-    },
-    {
       "uuid": "5f623c75-5a4e-4d1b-a805-1ec089349f0e",
       "name": "MD/DOOM",
       "description": "Yes, the SidecarTridge Multi-device is brilliant, but can it run DOOM? MD/DOOM is full speed, fully playable Doom on your Atari ST, TT or Falcon, with sound effects and OPL2 music on all of them. Download the level packs and get shooting. Find out more at <a href=\"https://neilrackett.com/atarist/md-doom\">neilrackett.com</a>.",
@@ -842,6 +818,29 @@
       "binary": "https://github.com/galvanoid/zynaps-wide/releases/download/v0.7.1/ZYNAPS-SC.uf2",
       "md5": "aa73d407f1c83add6587888558994abf",
       "version": "0.7.1-zynaps-wide",
+      "previous_versions": [],
+      "official": false,
+      "creator": "galvanoid"
+    },
+    {
+      "uuid": "9b67f9c9-a14d-4c28-9c46-78f0546c953b",
+      "name": "Nemesis",
+      "description": "Arcade emulator for ST and STE. Requires your own MAME nemesis.zip (World parent). Prepare /NEMESIS/NEMESIS.DAT on SD before launch. First SD release, physical SD startup pending verification. <a href=\"https://github.com/galvanoid/nemesis-sidecart#installation\">Setup tool and instructions</a>",
+      "image": "",
+      "tags": [
+        "Game",
+        "Emulator",
+        "Original files required"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE"
+      ],
+      "binary": "https://github.com/galvanoid/nemesis-sidecart/releases/download/v0.3.0/NEMESIS.UF2",
+      "md5": "a9479763b348d17db42dd997095e98fb",
+      "version": "0.3.0-nemesis",
       "previous_versions": [],
       "official": false,
       "creator": "galvanoid"
