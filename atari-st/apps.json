@@ -80,7 +80,9 @@
       "description": "Turn your Atari into a games console. Flip through more than two thousand classics by their title screens, chip music playing, pick one and press fire: the Multi-device fetches its disks over Wi-Fi and boots it straight away. No floppies to swap, no files to hunt for, and your saves stay on the microSD card. <a target='_blank' rel='noopener noreferrer' href='https://docs.sidecartridge.com/sidecartridge-multidevice/microfirmwares/games-console/'>Learn how</a>",
       "image": "https://raw.githubusercontent.com/sidecartridge/md-console/main/icon.png",
       "tags": [
-        "Games"
+        "Game",
+        "Floppy",
+        "Catalogs"
       ],
       "devices": [
         "ST",
@@ -88,10 +90,16 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://atarist.sidecartridge.com/1d7daa0e-8c36-43cf-b619-7265ea603338-v1.0.0.uf2",
-      "md5": "0f19e97f157c7ba5de9f7c6059d22314",
-      "version": "v1.0.0",
-      "previous_versions": [],
+      "binary": "https://github.com/sidecartridge/md-console/releases/download/v1.0.1/1d7daa0e-8c36-43cf-b619-7265ea603338-v1.0.1.uf2",
+      "md5": "d4c2d3ed7d6b277b6e882a9f2182ac8b",
+      "version": "v1.0.1",
+      "previous_versions": [
+        {
+          "version": "v1.0.0",
+          "binary": "https://atarist.sidecartridge.com/1d7daa0e-8c36-43cf-b619-7265ea603338-v1.0.0.uf2",
+          "md5": "0f19e97f157c7ba5de9f7c6059d22314"
+        }
+      ],
       "official": true,
       "creator": "sidecartridge"
     },
@@ -887,10 +895,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.1/13a10429-2939-457a-a284-c996cfc519c5-v1.0.1.uf2",
-      "md5": "bf4f15fecc69d5f2cadf22f45227c3c8",
-      "version": "v1.0.1",
+      "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.2/13a10429-2939-457a-a284-c996cfc519c5-v1.0.2.uf2",
+      "md5": "09c8356d2692a58a39aa221653d95dcc",
+      "version": "v1.0.2",
       "previous_versions": [
+        {
+          "version": "v1.0.1",
+          "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.1/13a10429-2939-457a-a284-c996cfc519c5-v1.0.1.uf2",
+          "md5": "bf4f15fecc69d5f2cadf22f45227c3c8"
+        },
         {
           "version": "v1.0.0",
           "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.0/13a10429-2939-457a-a284-c996cfc519c5-v1.0.0.uf2",

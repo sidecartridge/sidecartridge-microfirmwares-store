@@ -268,10 +268,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.3.1/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.3.1.uf2",
-      "md5": "1ee8a1db7c6be0000e9ad4aa9ece6785",
-      "version": "v0.3.1",
+      "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.3.2/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.3.2.uf2",
+      "md5": "96cee8a391b3d4753399dad2ccdd62e3",
+      "version": "v0.3.2",
       "previous_versions": [
+        {
+          "version": "v0.3.1",
+          "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.3.1/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.3.1.uf2",
+          "md5": "1ee8a1db7c6be0000e9ad4aa9ece6785"
+        },
         {
           "version": "v0.3.0",
           "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.3.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.3.0.uf2",
@@ -301,10 +306,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.1/13a10429-2939-457a-a284-c996cfc519c5-v1.0.1.uf2",
-      "md5": "bf4f15fecc69d5f2cadf22f45227c3c8",
-      "version": "v1.0.1",
+      "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.2/13a10429-2939-457a-a284-c996cfc519c5-v1.0.2.uf2",
+      "md5": "09c8356d2692a58a39aa221653d95dcc",
+      "version": "v1.0.2",
       "previous_versions": [
+        {
+          "version": "v1.0.1",
+          "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.1/13a10429-2939-457a-a284-c996cfc519c5-v1.0.1.uf2",
+          "md5": "bf4f15fecc69d5f2cadf22f45227c3c8"
+        },
         {
           "version": "v1.0.0",
           "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.0/13a10429-2939-457a-a284-c996cfc519c5-v1.0.0.uf2",
