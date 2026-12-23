@@ -75,6 +75,27 @@
       "creator": "sidecartridge"
     },
     {
+      "uuid": "1d7daa0e-8c36-43cf-b619-7265ea603338",
+      "name": "Games Console",
+      "description": "Turn your Atari into a games console. Flip through more than two thousand classics by their title screens, chip music playing, pick one and press fire: the Multi-device fetches its disks over Wi-Fi and boots it straight away. No floppies to swap, no files to hunt for, and your saves stay on the microSD card. <a target='_blank' rel='noopener noreferrer' href='https://docs.sidecartridge.com/sidecartridge-multidevice/microfirmwares/games-console/'>Learn how</a>",
+      "image": "https://raw.githubusercontent.com/sidecartridge/md-console/main/icon.png",
+      "tags": [
+        "Games"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE"
+      ],
+      "binary": "https://atarist.sidecartridge.com/1d7daa0e-8c36-43cf-b619-7265ea603338-v1.0.0.uf2",
+      "md5": "0f19e97f157c7ba5de9f7c6059d22314",
+      "version": "v1.0.0",
+      "previous_versions": [],
+      "official": true,
+      "creator": "sidecartridge"
+    },
+    {
       "uuid": "1f730536-e6a4-415b-8814-bf261d73c484",
       "name": "Cubase Dongle Emulator",
       "description": "Emulates Steinberg's Cubase 2 (black) and Cubase 3 (red) copy-protection dongles on the SidecarTridge MultiDevice, so you can run Cubase on a real Atari ST without the original hardware key. Pick the dongle from the boot menu and it launches straight into GEM. <a target='_blank' rel='noopener noreferrer' href='https://docs.sidecartridge.com/sidecartridge-multidevice/microfirmwares/cubase-dongles/'>Learn how</a>",
@@ -619,8 +640,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-megadrive/318acd27-af10-45c2-8098-a5a2be378055.uf2",
-      "md5": "33a8415595b0aeeebd132c63d58a2e3d",
-      "version": "v1.0.0-beta.2",
+      "md5": "f529fe56cfac718706c28ab63b931edd",
+      "version": "v1.0.0-beta.3",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
