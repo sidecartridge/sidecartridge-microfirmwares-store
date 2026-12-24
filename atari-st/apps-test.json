@@ -292,6 +292,28 @@
       "creator": "starious"
     },
     {
+      "uuid": "51f75f15-7875-4073-bcd2-e6f0dd78c1c9",
+      "name": "Apple II Emulator",
+      "description": "Apple ][+ emulator: the RP2040 runs the Apple, the Atari ST shows the picture, plays the speaker on its YM2149 and supplies keyboard and joystick. Disk II images and the Apple ROMs from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_apple2_emu#what-you-need'>Learn more</a>",
+      "image": "https://raw.githubusercontent.com/volkerm25/sidecart_apple2_emu/main/icon.png",
+      "tags": [
+        "Emulator",
+        "Apple II"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE"
+      ],
+      "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.1.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.1.0.uf2",
+      "md5": "a72bbea0c6dbc34aed7b748fce966886",
+      "version": "v0.1.0",
+      "previous_versions": [],
+      "official": false,
+      "creator": "starious"
+    },
+    {
       "uuid": "13a10429-2939-457a-a284-c996cfc519c5",
       "name": "Atari 800XL Emulator",
       "description": "Atari 800XL emulator: the RP2040 runs the Atari 8-bit computer, the Atari ST shows the picture, plays the sound on its YM2149 and supplies keyboard and joystick. OS and BASIC ROMs from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_800xl_emu#what-you-need'>Learn more</a>",
