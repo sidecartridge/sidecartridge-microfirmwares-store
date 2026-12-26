@@ -385,6 +385,8 @@ Common causes, and what they mean:
 - Edit your hosted `apps.json` (add/remove apps, bump `version`, append `previous_versions`).
 - The store rebuilds daily and picks the change up; ask the maintainer if you need it sooner.
   Nothing changes on your side — the URL stays the same, and no new pull request is needed.
+- If your file can't be read or doesn't validate that day, your apps stay as last published. To
+  remove an app, take it out of the file; to remove them all, publish `{ "apps": [] }`.
 
 ---
 
