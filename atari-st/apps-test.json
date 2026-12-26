@@ -13,6 +13,12 @@
       "url": "https://neilrackett.com",
       "official": false
     },
+    "galvanoid": {
+      "id": "galvanoid",
+      "name": "Galvanoid",
+      "url": "https://github.com/galvanoid",
+      "official": false
+    },
     "starious": {
       "id": "starious",
       "name": "STarious",
@@ -222,6 +228,32 @@
       "creator": "neilrackett"
     },
     {
+      "uuid": "e6bac565-427c-48ff-a24f-4047b788fa51",
+      "name": "STNext Office + Network (Beta)",
+      "description": "Beta / work in progress. Only Email, ChatGPT, SSH Terminal and Calculator are currently functional; other Office apps are placeholders.",
+      "image": "",
+      "tags": [
+        "Beta",
+        "Work in progress",
+        "GEMDRIVE",
+        "Email",
+        "ChatGPT",
+        "SSH"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE"
+      ],
+      "binary": "https://github.com/galvanoid/sidecartridge/releases/download/stnext-0.6.17-beta/STNEXT-SC.uf2",
+      "md5": "5f3274aacd9883729df4a70a1ec327e0",
+      "version": "0.6.17-stnext-beta",
+      "previous_versions": [],
+      "official": false,
+      "creator": "galvanoid"
+    },
+    {
       "uuid": "fb38ddf9-d35d-423e-9384-b6d7be6daf43",
       "name": "Amstrad CPC Emulator",
       "description": "Amstrad CPC 6128 and 664 emulator: the RP2040 runs the CPC, the Atari ST shows the picture, plays the sound on its YM2149 and supplies keyboard and joystick. DSK disc images and the CPC ROMs from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_cpc_emu#what-you-need'>Learn more</a>",
@@ -279,10 +311,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.2.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.2.0.uf2",
-      "md5": "9780a5b049a6abd282dfd82632fc9850",
-      "version": "v0.2.0",
+      "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.3.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.3.0.uf2",
+      "md5": "35311d666451633c51c1ed9652ce26db",
+      "version": "v0.3.0",
       "previous_versions": [
+        {
+          "version": "v0.2.0",
+          "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.2.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.2.0.uf2",
+          "md5": "9780a5b049a6abd282dfd82632fc9850"
+        },
         {
           "version": "v0.1.0",
           "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.1.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.1.0.uf2",
@@ -307,10 +344,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.2/13a10429-2939-457a-a284-c996cfc519c5-v1.0.2.uf2",
-      "md5": "09c8356d2692a58a39aa221653d95dcc",
-      "version": "v1.0.2",
+      "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.1.0/13a10429-2939-457a-a284-c996cfc519c5-v1.1.0.uf2",
+      "md5": "47ebadc055d497d730b16c552d670442",
+      "version": "v1.1.0",
       "previous_versions": [
+        {
+          "version": "v1.0.2",
+          "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.2/13a10429-2939-457a-a284-c996cfc519c5-v1.0.2.uf2",
+          "md5": "09c8356d2692a58a39aa221653d95dcc"
+        },
         {
           "version": "v1.0.1",
           "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.1/13a10429-2939-457a-a284-c996cfc519c5-v1.0.1.uf2",
