@@ -15,6 +15,9 @@ Each registry declares a release `channel` (D-19): `stable` (default) writes
 build independently — a failing non-stable channel leaves its previous file untouched and
 does not stop the others (a failing stable channel is fatal).
 
+A creator origin that still fails after the retries keeps the apps it has in the last
+published catalog, with a WARNING (D-28).
+
 Detached from the UI — a maintainer/CI tool. Stdlib only. Run from the repo root:
 
     python3 tools/build_catalog.py            # rebuild all platforms, all channels
@@ -25,16 +28,20 @@ Detached from the UI — a maintainer/CI tool. Stdlib only. Run from the repo ro
 """
 import argparse
 import glob
+import http.client
 import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # repo root (tools/..)
 APP_REQUIRED = {"uuid", "name", "description", "image", "tags", "devices",
                 "binary", "md5", "version", "previous_versions"}
 FETCH_TIMEOUT = 20
+FETCH_RETRY_DELAYS = (5, 20)           # seconds before the 2nd and 3rd attempts (D-28)
 CHANNELS = ("stable", "test", "dev")   # D-19; "stable" is the default and the public one
 DEFAULT_CHANNEL = "stable"
 
@@ -49,6 +56,20 @@ def load_local(rel_path):
 
 
 def fetch_remote(url):
+    """Fetch an origin, retrying what may be a passing fault (D-28): network errors, HTTP
+    5xx, 408 and 429. Any other HTTP error, or a body that isn't JSON, fails at once."""
+    for delay in FETCH_RETRY_DELAYS:
+        try:
+            return fetch_once(url)
+        except (OSError, http.client.HTTPException) as e:   # URLError and timeouts are OSErrors
+            if isinstance(e, urllib.error.HTTPError) and e.code < 500 and e.code not in (408, 429):
+                raise
+            log(f"    (retry in {delay}s) {url}: {e}")
+            time.sleep(delay)
+    return fetch_once(url)
+
+
+def fetch_once(url):
     req = urllib.request.Request(url, headers={"User-Agent": "sidecartridge-build-catalog"})
     with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT) as r:
         status = getattr(r, "status", r.getcode())
@@ -117,6 +138,15 @@ def load_origin_apps(origin):
         raise RuntimeError("origin has neither 'source' nor 'url'")
     VALIDATE(data)
     return data.get("apps", [])
+
+
+def load_published_apps(rel_path, cid):
+    """Creator `cid`'s apps in the catalog already published at `rel_path`, back in origin
+    shape (D-28). Empty when there is no such file or the creator isn't in it."""
+    if not os.path.exists(os.path.join(ROOT, rel_path)):
+        return []
+    return [{k: v for k, v in app.items() if k not in ("official", "creator")}
+            for app in load_local(rel_path).get("apps", []) if app.get("creator") == cid]
 
 
 def load_blacklist(platform):
@@ -199,9 +229,10 @@ def normalize_devices(devices, canon):
 def build_platform(registry_rel, check=False, strict=False):
     """Build one platform. Returns (changed: bool). Raises on hard errors.
 
-    Resilience (D-16): a broken *unofficial* origin is skipped (non-fatal) so one
-    creator's bad feed can't break the build; only the official origin failing is
-    fatal. Under `strict` (PR gate) ANY invalid/unreachable origin is fatal."""
+    Resilience (D-16, D-28): a broken *unofficial* origin is non-fatal, so one creator's
+    bad feed can't break the build; its apps stay as last published, or it is skipped if
+    it has none. Only the official origin failing is fatal. Under `strict` (PR gate) ANY
+    invalid/unreachable origin is fatal."""
     reg = load_local(registry_rel)
     validate_registry(reg)
     platform = reg["platform"]
@@ -219,6 +250,8 @@ def build_platform(registry_rel, check=False, strict=False):
     if not any(o.get("official") for o in ordered):
         raise RuntimeError(f"{label}: the official origin must be enabled")
 
+    name = "apps.json" if channel == DEFAULT_CHANNEL else f"apps-{channel}.json"
+    out_rel = os.path.join(platform, name)
     creators, apps, seen = {}, [], set()
     errors = []
     canon = DEVICE_CANON.get(platform)     # None => platform not in platforms.json, no allow-list
@@ -236,9 +269,13 @@ def build_platform(registry_rel, check=False, strict=False):
             if is_official or strict:
                 errors.append(f"{label}: origin '{cid}' ({tag}) failed: {e}")
                 log(f"  - {cid} ({tag}): ERROR — {e}")
-            else:
-                log(f"  - {cid} ({tag}): SKIP — {e}")
-            continue
+                continue
+            origin_apps = load_published_apps(out_rel, cid)
+            outcome = f"kept its {len(origin_apps)} published app(s)" if origin_apps else "skipped"
+            # At the start of the line: rebuild-catalog.yml turns '^WARNING:' into an annotation.
+            log(f"WARNING: {label}: origin '{cid}' failed, {outcome}: {e}")
+            if not origin_apps:
+                continue
 
         c = o["creator"]
         creators[cid] = {"id": cid, "name": c.get("name")}
@@ -295,8 +332,6 @@ def build_platform(registry_rel, check=False, strict=False):
     consolidated = {"creators": creators, "apps": apps}
     log(f"  => {len(apps)} app(s), {len(creators)} creator(s)")
 
-    name = "apps.json" if channel == DEFAULT_CHANNEL else f"apps-{channel}.json"
-    out_rel = os.path.join(platform, name)
     out_abs = os.path.join(ROOT, out_rel)
     text = json.dumps(consolidated, indent=2, ensure_ascii=False) + "\n"
     if check:

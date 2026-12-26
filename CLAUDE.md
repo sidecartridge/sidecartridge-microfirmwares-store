@@ -60,6 +60,8 @@ index.html loads platforms.json, then one consolidated catalog per platform
   remote `url`, not an in-repo `source`.
 - Channels build independently: a failing `test`/`dev` channel leaves its previous file in place
   and only warns; a failing `stable` channel is fatal. The `dev` channel is official-only.
+- A creator origin that can't be read or doesn't validate, after retries, keeps the apps it has in
+  the published catalog and warns. To take a creator out, remove or disable its registry entry.
 - `platforms.json` lists the platforms the site shows (only `atari-st` today); `test/platforms.json`
   is the fixture equivalent with all six. Platform logos are in `assets/platforms/`.
 - Schemas in `schema/` are the contracts: `apps` (creator-hosted file), `origins` (registry),
