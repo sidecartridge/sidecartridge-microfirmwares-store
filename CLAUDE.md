@@ -62,8 +62,8 @@ index.html loads platforms.json, then one consolidated catalog per platform
   and only warns; a failing `stable` channel is fatal. The `dev` channel is official-only.
 - A creator origin that can't be read or doesn't validate, after retries, keeps the apps it has in
   the published catalog and warns. To take a creator out, remove or disable its registry entry.
-- `platforms.json` lists the platforms the site shows (only `atari-st` today); `test/platforms.json`
-  is the fixture equivalent with all six. Platform logos are in `assets/platforms/`.
+- `platforms.json` lists the platforms the site shows (only `atari-st` today; `atari-2600` is
+  built but has `enabled: false`); `test/platforms.json` is the fixture equivalent with all six. Platform logos are in `assets/platforms/`.
 - Schemas in `schema/` are the contracts: `apps` (creator-hosted file), `origins` (registry),
   `catalog` (build output), `blacklist`. Top-level `_comment` / `_example_*` keys in registries and
   blacklists are inert documentation the build ignores.
@@ -81,7 +81,7 @@ both in step with schema or build-tool changes.
 - `validate-origins.yml`: the required `validate` check on every PR. It runs the strict check only
   when the PR touches `origins/`, `blacklist/`, `schema/` or `tools/build_catalog.py`, otherwise it
   passes as a no-op so the required check always reports.
-- `rebuild-catalog.yml`: daily at 06:00 UTC (or manual) re-runs the build to pick up changes in
+- `rebuild-catalog.yml`: every 6 hours (or manual) re-runs the build to pick up changes in
   remote origins and commits any changed catalogs as `github-actions[bot]`, pushing with the
   `REBUILD_TOKEN` admin PAT so it bypasses branch protection and triggers a deploy. Run it by hand
   to make a blacklist or registry change visible immediately.

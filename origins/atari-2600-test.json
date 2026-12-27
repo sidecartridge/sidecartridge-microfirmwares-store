@@ -1,0 +1,18 @@
+{
+  "_comment": "Build-time origins registry for the TEST channel of the Atari 2600. See origins/atari-2600.json.",
+  "platform": "atari-2600",
+  "channel": "test",
+  "origins": [
+    {
+      "creator": {
+        "id": "sidecartridge",
+        "name": "SidecarTridge",
+        "url": "https://sidecartridge.com",
+        "image": "assets/platforms/atari-2600.png"
+      },
+      "official": true,
+      "enabled": true,
+      "url": "https://github.com/sidecartridge/sidecartridge-microfirmwares-catalog/releases/latest/download/atari-2600-apps-test.json"
+    }
+  ]
+}

@@ -9,6 +9,16 @@
       "devices": ["ST", "STE", "MegaST", "MegaSTE", "TT", "Falcon"],
       "enabled": true,
       "order": 1
+    },
+    {
+      "id": "atari-2600",
+      "name": "Atari 2600",
+      "description": "Atari 2600 / VCS game console.",
+      "apps_url": "atari-2600/apps.json",
+      "image": "assets/platforms/atari-2600.png",
+      "devices": ["2600"],
+      "enabled": false,
+      "order": 2
     }
   ]
 }
