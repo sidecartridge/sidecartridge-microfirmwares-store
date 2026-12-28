@@ -127,7 +127,7 @@ revalidates the entry and refetches the URL. It must be green before the PR can 
 ## Afterwards
 
 No second pull request. To ship a new version they update their own `apps.json` in place at the
-same URL, and the store rebuilds daily and picks it up.
+same URL, and the store rebuilds every hour and picks it up.
 
 ## Reference
 

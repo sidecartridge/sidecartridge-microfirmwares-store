@@ -293,7 +293,7 @@ merged**. If it fails, see [§8](#8-if-the-check-fails).
 ### Step 7 — review, merge, publish
 
 A maintainer reviews your entry and your catalogue — curation is the trust gate, and listing is not
-an endorsement. After merge, the build runs (a maintainer triggers it, or the scheduled daily
+an endorsement. After merge, the build runs (a maintainer triggers it, or the scheduled hourly
 rebuild picks it up), the site deploys, and your apps appear attributed to you.
 
 **You never** edit the consolidated catalogue, run the build yourself, or change any schema.
@@ -383,9 +383,9 @@ Common causes, and what they mean:
 ## 9. Updating your catalogue
 
 - Edit your hosted `apps.json` (add/remove apps, bump `version`, append `previous_versions`).
-- The store rebuilds daily and picks the change up; ask the maintainer if you need it sooner.
+- The store rebuilds every hour and picks the change up; ask the maintainer if you need it sooner.
   Nothing changes on your side — the URL stays the same, and no new pull request is needed.
-- If your file can't be read or doesn't validate that day, your apps stay as last published. To
+- If your file can't be read or doesn't validate at a rebuild, your apps stay as last published. To
   remove an app, take it out of the file; to remove them all, publish `{ "apps": [] }`.
 
 ---
