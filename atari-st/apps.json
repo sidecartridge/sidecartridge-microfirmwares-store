@@ -880,8 +880,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/atarist-rott/801e2a14-a081-490f-8238-dda4b6205b47.uf2",
-      "md5": "b07f8d19b9c5ff83d140a5e4501219ca",
-      "version": "v1.4.0-beta.8",
+      "md5": "ea9af42ad0824052501f3d55e7e53af4",
+      "version": "v1.4.0",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -933,6 +933,92 @@
       "creator": "galvanoid"
     },
     {
+      "uuid": "fb38ddf9-d35d-423e-9384-b6d7be6daf43",
+      "name": "Amstrad CPC Emulator",
+      "description": "Amstrad CPC 6128 and 664 emulator: the RP2040 runs the CPC, the Atari ST shows the picture, plays the sound on its YM2149 and supplies keyboard and joystick. DSK disc images and the CPC ROMs from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_cpc_emu#what-you-need'>Learn more</a>",
+      "image": "https://raw.githubusercontent.com/volkerm25/sidecart_cpc_emu/main/icon.png",
+      "tags": [
+        "Emulator",
+        "Amstrad CPC"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE"
+      ],
+      "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v1.0.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v1.0.0.uf2",
+      "md5": "5cbfa2c399bab5f843ff25ef6235087e",
+      "version": "v1.0.0",
+      "previous_versions": [
+        {
+          "version": "v0.4.0",
+          "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.4.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.4.0.uf2",
+          "md5": "994c1dfc524ea0563b1366306f203487"
+        },
+        {
+          "version": "v0.3.2",
+          "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.3.2/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.3.2.uf2",
+          "md5": "96cee8a391b3d4753399dad2ccdd62e3"
+        },
+        {
+          "version": "v0.3.1",
+          "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.3.1/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.3.1.uf2",
+          "md5": "1ee8a1db7c6be0000e9ad4aa9ece6785"
+        },
+        {
+          "version": "v0.3.0",
+          "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.3.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.3.0.uf2",
+          "md5": "8e54bbd501d250a50ddb25842c1e4ebc"
+        },
+        {
+          "version": "v0.1.0",
+          "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.1.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.1.0.uf2",
+          "md5": "a7deaa2b27300473b97d02219b246746"
+        }
+      ],
+      "official": false,
+      "creator": "starious"
+    },
+    {
+      "uuid": "51f75f15-7875-4073-bcd2-e6f0dd78c1c9",
+      "name": "Apple II Emulator",
+      "description": "Apple ][+ emulator: the RP2040 runs the Apple, the Atari ST shows the picture, plays the speaker on its YM2149 and supplies keyboard and joystick. Disk II images and the Apple ROMs from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_apple2_emu#what-you-need'>Learn more</a>",
+      "image": "https://raw.githubusercontent.com/volkerm25/sidecart_apple2_emu/main/icon.png",
+      "tags": [
+        "Emulator",
+        "Apple II"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE"
+      ],
+      "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v1.0.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v1.0.0.uf2",
+      "md5": "9d00086675c4d0476ff9e19995bc57e1",
+      "version": "v1.0.0",
+      "previous_versions": [
+        {
+          "version": "v0.3.0",
+          "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.3.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.3.0.uf2",
+          "md5": "35311d666451633c51c1ed9652ce26db"
+        },
+        {
+          "version": "v0.2.0",
+          "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.2.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.2.0.uf2",
+          "md5": "9780a5b049a6abd282dfd82632fc9850"
+        },
+        {
+          "version": "v0.1.0",
+          "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.1.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.1.0.uf2",
+          "md5": "a72bbea0c6dbc34aed7b748fce966886"
+        }
+      ],
+      "official": false,
+      "creator": "starious"
+    },
+    {
       "uuid": "13a10429-2939-457a-a284-c996cfc519c5",
       "name": "Atari 800XL Emulator",
       "description": "Atari 800XL emulator: the RP2040 runs the Atari 8-bit computer, the Atari ST shows the picture, plays the sound on its YM2149 and supplies keyboard and joystick. OS and BASIC ROMs from the SD card. <a target='_blank' href='https://github.com/volkerm25/sidecart_800xl_emu#what-you-need'>Learn more</a>",
@@ -947,10 +1033,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.2/13a10429-2939-457a-a284-c996cfc519c5-v1.0.2.uf2",
-      "md5": "09c8356d2692a58a39aa221653d95dcc",
-      "version": "v1.0.2",
+      "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.1.0/13a10429-2939-457a-a284-c996cfc519c5-v1.1.0.uf2",
+      "md5": "47ebadc055d497d730b16c552d670442",
+      "version": "v1.1.0",
       "previous_versions": [
+        {
+          "version": "v1.0.2",
+          "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.2/13a10429-2939-457a-a284-c996cfc519c5-v1.0.2.uf2",
+          "md5": "09c8356d2692a58a39aa221653d95dcc"
+        },
         {
           "version": "v1.0.1",
           "binary": "https://github.com/volkerm25/sidecart_800xl_emu/releases/download/v1.0.1/13a10429-2939-457a-a284-c996cfc519c5-v1.0.1.uf2",
@@ -1000,10 +1091,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v1.1.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v1.1.0.uf2",
-      "md5": "e6cddb60c0ef04e3852495550f2767e7",
-      "version": "v1.1.0",
+      "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v1.4.1/a801bcb1-6755-44f4-8d6d-922b7699976f-v1.4.1.uf2",
+      "md5": "fbc940674014fe447339419a53a730ed",
+      "version": "v1.4.1",
       "previous_versions": [
+        {
+          "version": "v1.1.0",
+          "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v1.1.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v1.1.0.uf2",
+          "md5": "e6cddb60c0ef04e3852495550f2767e7"
+        },
         {
           "version": "v1.0.0",
           "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v1.0.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v1.0.0.uf2",

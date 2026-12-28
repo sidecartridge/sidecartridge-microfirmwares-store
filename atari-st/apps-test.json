@@ -268,10 +268,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.4.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.4.0.uf2",
-      "md5": "994c1dfc524ea0563b1366306f203487",
-      "version": "v0.4.0",
+      "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v1.0.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v1.0.0.uf2",
+      "md5": "5cbfa2c399bab5f843ff25ef6235087e",
+      "version": "v1.0.0",
       "previous_versions": [
+        {
+          "version": "v0.4.0",
+          "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.4.0/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.4.0.uf2",
+          "md5": "994c1dfc524ea0563b1366306f203487"
+        },
         {
           "version": "v0.3.2",
           "binary": "https://github.com/volkerm25/sidecart_cpc_emu/releases/download/v0.3.2/fb38ddf9-d35d-423e-9384-b6d7be6daf43-v0.3.2.uf2",
@@ -311,10 +316,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.3.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.3.0.uf2",
-      "md5": "35311d666451633c51c1ed9652ce26db",
-      "version": "v0.3.0",
+      "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v1.0.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v1.0.0.uf2",
+      "md5": "9d00086675c4d0476ff9e19995bc57e1",
+      "version": "v1.0.0",
       "previous_versions": [
+        {
+          "version": "v0.3.0",
+          "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.3.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.3.0.uf2",
+          "md5": "35311d666451633c51c1ed9652ce26db"
+        },
         {
           "version": "v0.2.0",
           "binary": "https://github.com/volkerm25/sidecart_apple2_emu/releases/download/v0.2.0/51f75f15-7875-4073-bcd2-e6f0dd78c1c9-v0.2.0.uf2",
@@ -402,9 +412,9 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v1.3.2/a801bcb1-6755-44f4-8d6d-922b7699976f-v1.3.2.uf2",
-      "md5": "b6942ae854c89b25faf8a7073b510728",
-      "version": "v1.3.2",
+      "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v1.4.1/a801bcb1-6755-44f4-8d6d-922b7699976f-v1.4.1.uf2",
+      "md5": "fbc940674014fe447339419a53a730ed",
+      "version": "v1.4.1",
       "previous_versions": [
         {
           "version": "v1.1.0",
