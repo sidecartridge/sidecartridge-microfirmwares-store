@@ -81,7 +81,7 @@ both in step with schema or build-tool changes.
 - `validate-origins.yml`: the required `validate` check on every PR. It runs the strict check only
   when the PR touches `origins/`, `blacklist/`, `schema/` or `tools/build_catalog.py`, otherwise it
   passes as a no-op so the required check always reports.
-- `rebuild-catalog.yml`: daily at 06:00 UTC (or manual) re-runs the build to pick up changes in
+- `rebuild-catalog.yml`: hourly (or manual) re-runs the build to pick up changes in
   remote origins and commits any changed catalogs as `github-actions[bot]`, pushing with the
   `REBUILD_TOKEN` admin PAT so it bypasses branch protection and triggers a deploy. Run it by hand
   to make a blacklist or registry change visible immediately.

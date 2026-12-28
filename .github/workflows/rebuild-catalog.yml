@@ -6,7 +6,7 @@ name: Rebuild catalog
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "0 6 * * *"   # daily, 06:00 UTC
+    - cron: "17 * * * *"   # hourly; not on the hour, when GitHub delays scheduled runs most
 
 permissions:
   contents: write   # only the fallback push (GITHUB_TOKEN) if REBUILD_TOKEN is unset
