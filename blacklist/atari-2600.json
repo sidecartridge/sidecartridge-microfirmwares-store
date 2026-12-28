@@ -1,0 +1,5 @@
+{
+  "_comment": "Emergency removal list for the atari-2600 platform, for its three channels. How to use it: blacklist/atari-st.json.",
+  "platform": "atari-2600",
+  "blocked": []
+}

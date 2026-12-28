@@ -1,0 +1,18 @@
+{
+  "_comment": "Build-time origins registry for the STABLE channel of the Atari 2600. The official list is published in the releases of sidecartridge-microfirmwares-catalog. Everything else is as in origins/atari-st.json. The platform is hidden on the site while platforms.json has it with enabled: false; its lists are served all the same, for the devices.",
+  "platform": "atari-2600",
+  "channel": "stable",
+  "origins": [
+    {
+      "creator": {
+        "id": "sidecartridge",
+        "name": "SidecarTridge",
+        "url": "https://sidecartridge.com",
+        "image": "assets/platforms/atari-2600.png"
+      },
+      "official": true,
+      "enabled": true,
+      "url": "https://github.com/sidecartridge/sidecartridge-microfirmwares-catalog/releases/latest/download/atari-2600-apps.json"
+    }
+  ]
+}

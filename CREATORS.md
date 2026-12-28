@@ -128,8 +128,9 @@ draft 2020-12). It is **identical for every creator** — only the content diffe
 
 ## 3. Platforms and where your origin lives
 
-**Atari ST (`atari-st`) is currently the only platform with a registry**, so today every creator
-origin goes there. To check whether that has changed, look at
+**Atari ST (`atari-st`) is currently the only platform the site shows**, so today every creator
+origin goes there. The Atari 2600 has a registry too, but it is still hidden. To check whether
+that has changed, look at
 [`platforms.json`](platforms.json) (the platforms the site offers) and the files in
 [`origins/`](origins) (the registries that exist).
 
@@ -293,8 +294,8 @@ merged**. If it fails, see [§8](#8-if-the-check-fails).
 ### Step 7 — review, merge, publish
 
 A maintainer reviews your entry and your catalogue — curation is the trust gate, and listing is not
-an endorsement. After merge, the build runs (a maintainer triggers it, or the scheduled daily
-rebuild picks it up), the site deploys, and your apps appear attributed to you.
+an endorsement. After merge, the build runs (a maintainer triggers it, or the scheduled
+rebuild, every 6 hours, picks it up), the site deploys, and your apps appear attributed to you.
 
 **You never** edit the consolidated catalogue, run the build yourself, or change any schema.
 
@@ -383,9 +384,9 @@ Common causes, and what they mean:
 ## 9. Updating your catalogue
 
 - Edit your hosted `apps.json` (add/remove apps, bump `version`, append `previous_versions`).
-- The store rebuilds daily and picks the change up; ask the maintainer if you need it sooner.
+- The store rebuilds every 6 hours and picks the change up; ask the maintainer if you need it sooner.
   Nothing changes on your side — the URL stays the same, and no new pull request is needed.
-- If your file can't be read or doesn't validate that day, your apps stay as last published. To
+- If your file can't be read or doesn't validate at a rebuild, your apps stay as last published. To
   remove an app, take it out of the file; to remove them all, publish `{ "apps": [] }`.
 
 ---

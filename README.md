@@ -75,8 +75,8 @@ either site applies to both. The banner is orestbida/cookieconsent v2.9.2 (MIT).
 ```
 
 to the `blocked` array, commit, and the next build drops the app from every channel of that
-platform (stable, test and dev), whoever published it. The daily rebuild picks it up; run
-`.github/workflows/rebuild-catalog.yml` by hand to make it immediate. Removing the entry puts the
+platform (stable, test and dev), whoever published it. The next rebuild (every 6 hours) picks it up;
+run `.github/workflows/rebuild-catalog.yml` by hand to make it immediate. Removing the entry puts the
 app back. This affects the catalog only, so a device that already downloaded the app keeps it.
 
 ## Backlog
