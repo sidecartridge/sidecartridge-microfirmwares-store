@@ -567,8 +567,60 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-doom/5f623c75-5a4e-4d1b-a805-1ec089349f0e.uf2",
-      "md5": "d5ac2ca2eeb895009895b4ddb6f23100",
-      "version": "v1.1.10",
+      "md5": "090f99512b08c6da7544a0e0f0ab2e47",
+      "version": "v1.1.16",
+      "previous_versions": [],
+      "official": false,
+      "creator": "neilrackett"
+    },
+    {
+      "uuid": "e087e19b-4869-482f-90ed-90125f992c41",
+      "name": "MD/Heretic",
+      "description": "Swap the shotgun for an elven wand. MD/Heretic brings Heretic: Shadow of the Serpent Riders to your Atari ST, TT or Falcon, with sound effects and OPL2 music on all of them. Download the level packs and play the nine levels of its first episode, City of the Damned. Find out more at <a href=\"https://neilrackett.com/atarist/md-heretic\">neilrackett.com</a>.",
+      "image": "https://downloads.neilrackett.com/md-doom/md-heretic.webp",
+      "tags": [
+        "Game",
+        "FPS",
+        "Joystick",
+        "Gamepad"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE",
+        "TT",
+        "Falcon"
+      ],
+      "binary": "https://downloads.neilrackett.com/md-doom/e087e19b-4869-482f-90ed-90125f992c41.uf2",
+      "md5": "48a46c95f829aa9dc0d37731987164d3",
+      "version": "v1.0.0",
+      "previous_versions": [],
+      "official": false,
+      "creator": "neilrackett"
+    },
+    {
+      "uuid": "9d7e0bbf-261a-4e9c-94a2-fe3250d0d8f5",
+      "name": "MD/Hexen",
+      "description": "Doom was only the beginning. MD/Hexen brings Hexen: Beyond Heretic to your Atari ST, TT or Falcon, with sound effects and OPL2 music on all of them. Download the level packs, pick a fighter, a cleric or a mage, and play the four levels of the demo. Find out more at <a href=\"https://neilrackett.com/atarist/md-hexen\">neilrackett.com</a>.",
+      "image": "https://downloads.neilrackett.com/md-doom/md-hexen.webp",
+      "tags": [
+        "Game",
+        "FPS",
+        "Joystick",
+        "Gamepad"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE",
+        "TT",
+        "Falcon"
+      ],
+      "binary": "https://downloads.neilrackett.com/md-doom/9d7e0bbf-261a-4e9c-94a2-fe3250d0d8f5.uf2",
+      "md5": "37f2df2fc51223c14425c0ac6cabff5a",
+      "version": "v1.0.1",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -620,8 +672,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-lynx/cc1533a1-da61-41c8-968a-2132ff1b769c.uf2",
-      "md5": "88f5c1cc03f177f5587bbacfa796123c",
-      "version": "v1.1.4",
+      "md5": "1f50fcd5560be56a4d2564a2d8d5b734",
+      "version": "v1.2.0",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -648,8 +700,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-megadrive/318acd27-af10-45c2-8098-a5a2be378055.uf2",
-      "md5": "f529fe56cfac718706c28ab63b931edd",
-      "version": "v1.0.0-beta.3",
+      "md5": "b68647ae0f37e582ac60176683332fec",
+      "version": "v1.0.0",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -773,8 +825,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-speccy/82172749-35b4-4878-b8f6-929d68f1a624.uf2",
-      "md5": "bc9ecbe3829708f2af674a0b11088538",
-      "version": "v2.0.3",
+      "md5": "b4b21cc35d92cb36255177e0bf3170e5",
+      "version": "v2.1.1",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -799,8 +851,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/ataritt-ttquake/176c379f-ecf4-4fd8-a973-44850d76b3dd.uf2",
-      "md5": "3f2a135508c24ef004c24457b9da5d4d",
-      "version": "v0.9.0-beta.5",
+      "md5": "2b00898886fc6c468b28feb31189e0d9",
+      "version": "v0.9.0-beta.6",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -948,10 +1000,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v1.0.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v1.0.0.uf2",
-      "md5": "6a53db5465d164947a7566dd2deceecd",
-      "version": "v1.0.0",
+      "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v1.1.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v1.1.0.uf2",
+      "md5": "e6cddb60c0ef04e3852495550f2767e7",
+      "version": "v1.1.0",
       "previous_versions": [
+        {
+          "version": "v1.0.0",
+          "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v1.0.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v1.0.0.uf2",
+          "md5": "6a53db5465d164947a7566dd2deceecd"
+        },
         {
           "version": "v0.6.0",
           "binary": "https://github.com/volkerm25/sidecart_c64_emu/releases/download/v0.6.0/a801bcb1-6755-44f4-8d6d-922b7699976f-v0.6.0.uf2",
