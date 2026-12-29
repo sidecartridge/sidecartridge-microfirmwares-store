@@ -86,6 +86,24 @@ both in step with schema or build-tool changes.
   `REBUILD_TOKEN` admin PAT so it bypasses branch protection and triggers a deploy. Run it by hand
   to make a blacklist or registry change visible immediately.
 
+## Independent check
+
+Every change to `origins/`, `blacklist/`, `schema/`, `platforms.json`, `tools/`, the workflows,
+`index.html` or `widget/` is checked by someone who did not write it, before its merge. The hourly
+rebuild's own commits and text-only changes don't need it.
+
+- A new agent, never a fork, gets only the goal, the acceptance, the diff and a frozen clean copy of
+  the tree, with a folder of its own to write in and a limit of 30 minutes. It is not told the
+  author's conclusions, test results or suspicions, and does not read `docs/epics/`.
+- It runs the checks and the site itself, compares the catalogs built before and after the change (no
+  app may disappear unless that is the goal), puts faults into its copy to see whether the checks
+  notice, and compares the documents with the code.
+- It changes nothing in this repository and uses no secrets, commits, pushes or workflow runs.
+- Each finding has a file, a line and the steps that show it, sorted into "must fix" and "small". It
+  lists what it could not check. "Nothing found" is a valid result.
+- The author reproduces a finding before fixing it, and someone else confirms the fix. One round, a
+  second only for fixes. Diego gets the verdict as written, with any disagreement and why.
+
 ## Build guide (`/build/`)
 
 `build/atari-st/01..11-*.html` are **generated** by `tools/build_guide.py` from
