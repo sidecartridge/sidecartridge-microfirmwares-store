@@ -510,8 +510,8 @@
     {
       "uuid": "f6b96229-873c-415d-992f-2555c7f7918d",
       "name": "File and Download manager",
-      "description": "Browse and download floppy image collections right from the repository or custom locations <a target='_blank' rel='noopener noreferrer' href='https://docs.sidecartridge.com/sidecartridge-multidevice/microfirmwares/browser/'>Learn how</a>",
-      "image": "https://raw.githubusercontent.com/sidecartridge/md-browser/refs/heads/main/icon.png",
+      "description": "Find Atari ST games and download their disks to the microSD card, and manage its files from your browser. <a target='_blank' rel='noopener noreferrer' href='https://docs.sidecartridge.com/sidecartridge-multidevice/microfirmwares/browser/'>Learn how</a>",
+      "image": "https://raw.githubusercontent.com/sidecartridge/md-browser/main/icon.png",
       "tags": [
         "Catalogs",
         "File Browser"
@@ -524,10 +524,15 @@
         "TT",
         "Falcon"
       ],
-      "binary": "https://atarist.sidecartridge.com/f6b96229-873c-415d-992f-2555c7f7918d-v2.1.1.uf2",
-      "md5": "fd2c63a774883c359cae4435f32ca217",
-      "version": "v2.1.1",
+      "binary": "https://github.com/sidecartridge/md-browser/releases/download/v3.0.0/f6b96229-873c-415d-992f-2555c7f7918d-v3.0.0.uf2",
+      "md5": "9a32ea65492b2a9a8e674af5fb45a33c",
+      "version": "v3.0.0",
       "previous_versions": [
+        {
+          "version": "v2.1.1",
+          "binary": "https://atarist.sidecartridge.com/f6b96229-873c-415d-992f-2555c7f7918d-v2.1.1.uf2",
+          "md5": "fd2c63a774883c359cae4435f32ca217"
+        },
         {
           "version": "v2.1.0",
           "binary": "https://atarist.sidecartridge.com/f6b96229-873c-415d-992f-2555c7f7918d-v2.1.0.uf2",
