@@ -194,10 +194,15 @@
         "MegaST",
         "MegaSTE"
       ],
-      "binary": "https://atarist.sidecartridge.com/5a7827c7-6b1a-4d4a-bc96-99d08e81aaac-v1.2.0.uf2",
-      "md5": "7702c867a0d91355753d111611a83fd4",
-      "version": "v1.2.0",
+      "binary": "https://github.com/sidecartridge/md-devops/releases/download/v1.2.1/5a7827c7-6b1a-4d4a-bc96-99d08e81aaac-v1.2.1.uf2",
+      "md5": "0568d9015227ae84c438e76d1e538a7f",
+      "version": "v1.2.1",
       "previous_versions": [
+        {
+          "version": "v1.2.0",
+          "binary": "https://atarist.sidecartridge.com/5a7827c7-6b1a-4d4a-bc96-99d08e81aaac-v1.2.0.uf2",
+          "md5": "7702c867a0d91355753d111611a83fd4"
+        },
         {
           "version": "v1.1.0",
           "binary": "https://atarist.sidecartridge.com/5a7827c7-6b1a-4d4a-bc96-99d08e81aaac-v1.1.0.uf2",
