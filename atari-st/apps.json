@@ -577,8 +577,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-doom/5f623c75-5a4e-4d1b-a805-1ec089349f0e.uf2",
-      "md5": "090f99512b08c6da7544a0e0f0ab2e47",
-      "version": "v1.1.16",
+      "md5": "46188e0765a083259d9631fb16168cd1",
+      "version": "v1.1.18",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -603,8 +603,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-doom/e087e19b-4869-482f-90ed-90125f992c41.uf2",
-      "md5": "48a46c95f829aa9dc0d37731987164d3",
-      "version": "v1.0.0",
+      "md5": "5661611d2fe9dce1de21fda8bfe4c2db",
+      "version": "v1.0.2",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -629,8 +629,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-doom/9d7e0bbf-261a-4e9c-94a2-fe3250d0d8f5.uf2",
-      "md5": "37f2df2fc51223c14425c0ac6cabff5a",
-      "version": "v1.0.1",
+      "md5": "10f0d85f3f367ccb949a9383440d71d0",
+      "version": "v1.0.3",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -837,6 +837,32 @@
       "binary": "https://downloads.neilrackett.com/md-speccy/82172749-35b4-4878-b8f6-929d68f1a624.uf2",
       "md5": "b4b21cc35d92cb36255177e0bf3170e5",
       "version": "v2.1.1",
+      "previous_versions": [],
+      "official": false,
+      "creator": "neilrackett"
+    },
+    {
+      "uuid": "27e527b8-4a95-439c-895e-411fea7603ae",
+      "name": "MD/Strife",
+      "description": "Doom with people to talk to. MD/Strife brings Strife: Quest for the Sigil to your Atari ST, TT or Falcon, with sound effects, voices and OPL2 music on all of them. Download the level packs, join the Movement and play the three levels of the demo. Find out more at <a href=\"https://neilrackett.com/atarist/md-strife\">neilrackett.com</a>.",
+      "image": "https://downloads.neilrackett.com/md-doom/md-strife.webp",
+      "tags": [
+        "Game",
+        "FPS",
+        "Joystick",
+        "Gamepad"
+      ],
+      "devices": [
+        "ST",
+        "STE",
+        "MegaST",
+        "MegaSTE",
+        "TT",
+        "Falcon"
+      ],
+      "binary": "https://downloads.neilrackett.com/md-doom/27e527b8-4a95-439c-895e-411fea7603ae.uf2",
+      "md5": "87ebc92156f383e3757ccc09bda2c407",
+      "version": "v1.0.0",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
