@@ -682,8 +682,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-lynx/cc1533a1-da61-41c8-968a-2132ff1b769c.uf2",
-      "md5": "1f50fcd5560be56a4d2564a2d8d5b734",
-      "version": "v1.2.0",
+      "md5": "8fa218709757c487d5002ade1dad6008",
+      "version": "v1.2.1",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -710,8 +710,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-megadrive/318acd27-af10-45c2-8098-a5a2be378055.uf2",
-      "md5": "b68647ae0f37e582ac60176683332fec",
-      "version": "v1.0.0",
+      "md5": "8c86a1e5bc61cc4890c2a76621936381",
+      "version": "v1.0.1",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -734,8 +734,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-mjpeg/5453cff2-e763-4bbb-b6df-d533493bcb85.uf2",
-      "md5": "d673ba935d5449fd9ffbeae89673324f",
-      "version": "v1.2.0",
+      "md5": "3ed50ecf7ae02209be0f02b33068cf6f",
+      "version": "v1.2.1",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
@@ -835,8 +835,8 @@
         "Falcon"
       ],
       "binary": "https://downloads.neilrackett.com/md-speccy/82172749-35b4-4878-b8f6-929d68f1a624.uf2",
-      "md5": "b4b21cc35d92cb36255177e0bf3170e5",
-      "version": "v2.1.1",
+      "md5": "ca5a1d7401e10d7629f0a473f029dcb9",
+      "version": "v2.1.2",
       "previous_versions": [],
       "official": false,
       "creator": "neilrackett"
